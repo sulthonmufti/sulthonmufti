@@ -99,8 +99,8 @@ Looking ahead, I'm interested in branching out into mobile development, with a p
 ```rust
 TypeScript                 84 hrs 1 min          ░░░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓   28.26 %
 JavaScript                 53 hrs 10 mins        ░░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓   17.88 %
-Java                       37 hrs 14 mins        ░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓   12.53 %
-PHP                        37 hrs 3 mins         ░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓   12.46 %
+Java                       37 hrs 14 mins        ░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓   12.52 %
+PHP                        37 hrs 6 mins         ░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓   12.48 %
 Other                      14 hrs 14 mins        ░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓   04.79 %
 ```
 
